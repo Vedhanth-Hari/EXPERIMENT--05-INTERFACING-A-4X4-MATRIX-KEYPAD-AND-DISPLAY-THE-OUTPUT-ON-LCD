@@ -179,15 +179,79 @@ https://engineeringxpert.com/wp-content/uploads/2022/04/26.png
 
 ## CIRCUIT DIAGRAM 
  
+ 
+<img width="1157" height="843" alt="Screenshot 2026-11-27 131210" src="https://github.com/user-attachments/assets/98d2c135-89cf-4c99-a25c-3c3273dbb244" />
+
 
 ## STM 32 CUBE PROGRAM :
+
+```
+
+* USER CODE BEGIN Header */
+
+  /* USER CODE BEGIN Error_Handler_Debug */
+
+  /* User can add his own implementation to report the HAL error return state */
+
+  __disable_irq();
+
+  while (1)
+
+  {
+
+  }
+
+  /* USER CODE END Error_Handler_Debug */
+
+}
+
+
+
+#ifdef  USE_FULL_ASSERT
+
+/**
+
+  * @brief  Reports the name of the source file and the source line number
+
+  *         where the assert_param error has occurred.
+
+  * @param  file: pointer to the source file name
+
+  * @param  line: assert_param error line source number
+
+  * @retval None
+
+  */
+
+void assert_failed(uint8_t *file, uint32_t line)
+
+{
+
+  /* USER CODE BEGIN 6 */
+
+  /* User can add his own implementation to report the file name and line number,
+
+     ex: printf("Wrong parameters value: file %s on line %d\r\n", file, line) */
+
+  /* USER CODE END 6 */
+
+}
+
+#endif /* USE_FULL_ASSERT */
+
+```
 
 
 
 ## Output screen shots of proteus  :
+<img width="1277" height="848" alt="Screenshot 2026-11-27 131150" src="https://github.com/user-attachments/assets/019bc746-ca03-467c-a3fa-a76a076d8367" />
  
+<img width="1037" height="852" alt="Screenshot 2026-11-27 131137" src="https://github.com/user-attachments/assets/d617dbfe-5d63-4899-8cfb-f7b41951abda" />
+<img width="1092" height="822" alt="Screenshot 2026-11-27 131110" src="https://github.com/user-attachments/assets/8263ec35-f934-4a25-818d-02e5d7922c9b" />
+
  
  ## CIRCUIT DIAGRAM (EXPORT THE GRAPHICS TO PDF AND ADD THE SCREEN SHOT HERE): 
+ <img width="895" height="665" alt="output" src="https://github.com/user-attachments/assets/c45840f9-2f6a-4b7a-aeb2-23ff027aad60" />
  
  
 ## Result :
